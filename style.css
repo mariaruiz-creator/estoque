@@ -1,3 +1,264 @@
 body {
     background-color: azure;
 }
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #1e293b; 
+    line-height: 1.6;
+}
+
+nav {
+    background-color: #0f172a; 
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+nav a:hover {
+    background-color: #1e293b;
+    color: #38bdf8; 
+}
+
+nav form {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+nav form span {
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+nav form button {
+    background-color: transparent;
+    color: #f87171;
+    border: 1px solid #f87171;
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+nav form button:hover {
+    background-color: #ef4444;
+    color: #ffffff;
+}
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+}
+
+h1 {
+    color: #0f172a;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #475569;
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.aviso {
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    background-color: #e0f2fe;
+    color: #0369a1;
+    border-left: 4px solid #0284c7;
+}
+
+.aviso.sucesso {
+    background-color: #dcfce7;
+    color: #15803d;
+    border-left-color: #16a34a;
+}
+
+.aviso.erro {
+    background-color: #fee2e2;
+    color: #b91c1c;
+    border-left-color: #dc2626;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 14px 16px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #1e293b;
+    color: #f8fafc;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+th:first-child {
+    border-top-left-radius: 6px;
+}
+
+th:last-child {
+    border-top-right-radius: 6px;
+}
+
+tr:hover {
+    background-color: #f8fafc;
+}
+
+tr.baixo {
+    background-color: #fffbeb; 
+}
+
+tr.baixo:hover {
+    background-color: #fef3c7;
+}
+
+tr.baixo td:nth-child(3) {
+    color: #d97706;
+    font-weight: 700;
+}
+
+.acoes {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.acoes a {
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 5px;
+    background-color: #0284c7; /* Azul tecnológico */
+    color: #ffffff;
+    transition: background-color 0.2s;
+}
+
+.acoes a:hover {
+    background-color: #0369a1;
+}
+
+.acoes a:nth-child(2) {
+    background-color: #475569;
+}
+
+.acoes a:nth-child(2):hover {
+    background-color: #334155;
+}
+
+.acoes form {
+    display: inline;
+}
+
+button.perigo {
+    background-color: #ef4444;
+    color: #ffffff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button.perigo:hover {
+    background-color: #dc2626;
+}
+
+/* Links gerais dentro do main */
+main p a {
+    color: #0284c7;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+main p a:hover {
+    text-decoration: underline;
+}
+
+main form:not(.acoes form) {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+}
+
+main label {
+    font-weight: 600;
+    color: #334155;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+main input, main select, main textarea {
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+main input:focus, main select:focus {
+    outline: none;
+    border-color: #0284c7;
+    box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+}
+
+main button[type="submit"]:not(.perigo) {
+    background-color: #0284c7;
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    align-self: flex-start;
+    transition: background-color 0.2s;
+}
+
+main button[type="submit"]:not(.perigo):hover {
+    background-color: #0369a1;
+}
