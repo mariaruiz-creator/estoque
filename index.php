@@ -3,6 +3,8 @@ require_once __DIR__.'/includes/init.php';
 
 $produtos = $pdo->query('select * from produtos order by nome')->fetchAll();
 
+$titulo = 'Produtos';
+
 require_once __DIR__ . '/includes/header.php';
 ?>
 
