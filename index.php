@@ -1,14 +1,16 @@
 <?php
-require_once __DIR__.'/includes/init.php';
+require_once __DIR__ . '/includes/init.php';
 
-$produtos = $pdo->query('select * from produtos order by nome')->fetchAll();
+exigir_login();
+
+$produtos = $pdo->query('SELECT * FROM produtos ORDER BY nome')->fetchAll();
 
 $titulo = 'Produtos';
 
 require_once __DIR__ . '/includes/header.php';
 ?>
 
-<h2>Essa é a página incial</h2>
+<h2>Essa é a página inicial</h2>
 
 <?php if (!$produtos): ?>
     <p>Nenhum produto cadastrado. <a href="produto.php">Cadastre o primeiro</a>.</p>
